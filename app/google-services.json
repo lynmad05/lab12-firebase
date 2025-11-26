@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "442963667058",
+    "project_id": "semana12medina",
+    "storage_bucket": "semana12medina.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:442963667058:android:317a067c61ca25cf2cfaeb",
+        "android_client_info": {
+          "package_name": "com.tecsup.semana12medina"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBihHjohqxiWAgrKufSGavq-hocyUiC5IE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
